@@ -57,11 +57,7 @@ A web app for managing a shop's products, stock and billing, built with Node.js 
 | `convert.js` | Unit conversions |
 | `images/` | Uploaded product images |
 
-## Security notes
 
-- Never commit `.env`. Make sure it is listed in `.gitignore`.
-- The data API routes do not currently check for a login. Do not expose the server to the internet until they do.
-- Anyone who can reach the server can create an account.
 
 ## Backup
 
