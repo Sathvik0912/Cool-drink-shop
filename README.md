@@ -58,7 +58,6 @@ A web app for managing a shop's products, stock and billing, built with Node.js 
 | `images/` | Uploaded product images |
 
 
-
 ## Backup
 
 Product images are stored in the local `images/` folder, not in Supabase. Back up that folder along with your database.
